@@ -1,4 +1,4 @@
-## Context of the project:
+## Context of the project
 Reactive Resume is a free, privacy-focused open-source resume builder that simplifies creating and sharing professional resumes. It offers multiple templates, drag-and-drop customization, and AI-powered content enhancement. Users can create unlimited resumes, optimize for different job applications, and share via personalized links while maintaining complete control over their data.
 
 ### How alive is the project?
@@ -41,5 +41,5 @@ The project is in an active evolution phase which is visible from the feature se
 ### Are there many issues to fix?
 With 226 open issues compared to 1,238 closed ones there are still issues to address, but the high number of closed issues shows good project maintenance. The existence of multiple open issues provides opportunities for contributors to get involved.
 
-## Reasons for choosing this project:
+## Reasons for choosing this project
 We selected Reactive Resume for its alignment with our development goals and experience. It has simple, well documented issues that enable us to contribute effectively from the start. The tech stack uses familiar technologies. We appreciate that the project is well prepared for new collaborators, with well defined contributing guidelines that establish clear pathways for participation.
