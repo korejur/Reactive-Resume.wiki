@@ -1,6 +1,6 @@
 # Embed URL/Website in College/Institution name (#2052)
 
-# Issue Description and Requirements
+## Issue Description and Requirements
 
 This issue proposes a feature enhancement for Reactive Resume to **optionally** allow users to associate a URL or website link with the "College/Institution" name entered in the education section.
 
@@ -25,7 +25,7 @@ Currently, the "College/Institution" field only accepts plain text. The suggeste
 
 This feature aims to improve the interactivity and professionalism of resumes created with Reactive Resume by providing direct, clickable access to the educational institution's website **when desired by the user**, facilitating verification or further exploration by resume viewers (e.g., recruiters, admissions committees).
 
-# Design of the changes
+## Design of the changes
 
 While designing this feature, a lot of time was spent understanding the code base to ensure seamless integration of the new feature into the already existing structure. 
 
@@ -35,7 +35,7 @@ Since this feature was only requested for the Institution name, we would only ad
 
 ![image 2](https://github.com/user-attachments/assets/c6761dc2-c274-45b5-ac71-2c3a9e15a604)
 
-# Changes to source files
+## Changes to source files
 
 There were 17 files altered:
 
@@ -65,7 +65,7 @@ form schemas:
 - `libs/schema/src/sections/education.ts`
 - `libs/schema/src/shared/url.ts`
 
-# Feature source code
+## Feature source code
 
 This feature is not something that existed in the current code. In simple terms, we would have to adapt the original form with an option to bind the URL to the institution name.
 
@@ -98,7 +98,7 @@ This is the final result in the PDF preview, the URL-bound in the Institution na
 
 ![image](https://github.com/user-attachments/assets/ab9fdec2-28c6-44ea-9dbf-4e021b0f9119)
 
-# Submit the fix
+## Submit the fix
 
 The commit message followed the contributing guidelines.
 
