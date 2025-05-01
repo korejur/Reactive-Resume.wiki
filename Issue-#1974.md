@@ -1,4 +1,4 @@
-## The issue
+## Employer/Company description at the beginning of each section
 
 ---
 
