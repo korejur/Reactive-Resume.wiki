@@ -1,7 +1,1 @@
-[Employer Company description at the beginning of e 1e57962bb56f8021afabc80593d3a004.md](https://github.com/user-attachments/files/20000508/Employer.Company.description.at.the.beginning.of.e.1e57962bb56f8021afabc80593d3a004.md)
-![image 1](https://github.com/user-attachments/assets/cbf75be7-8c95-4223-b73f-86c2da60327f)
-![image 2](https://github.com/user-attachments/assets/8d58f3b5-c730-4750-925a-350b1a6cc4f2)
-![image 3](https://github.com/user-attachments/assets/38ecb808-100b-47be-825d-de3c2ae7d2a3)
-![image 4](https://github.com/user-attachments/assets/5ddf9b0a-d5f4-4976-80ac-6390de24e8ff)
-![image 5](https://github.com/user-attachments/assets/f91c8f49-a967-4434-8290-3e25106fb070)
-![image](https://github.com/user-attachments/assets/bac13c8b-dadc-4a35-a879-66de73cec016)
+.
