@@ -15,7 +15,9 @@ This user user requested this feature on the basis that not everyone is familiar
 
 ![Figure 1 - Example of other input boxes in the experience section](https://github.com/user-attachments/assets/f57d6608-ed2f-49fa-aa14-fb7c08ab80d4)
 
-Figure 1 - Example of other input boxes in the experience section
+*Figure 1 - Example of other input boxes in the experience section*
+
+
 
 ## Design of the fix
 
@@ -35,7 +37,7 @@ To be clear, the goal was to introduce a new optional input, one that would be n
 ![Figure 2 - Diagram representing the user flow for adding a Company Description
 ](https://github.com/user-attachments/assets/00c635aa-5025-402c-9db9-52aa56c95066)
 
-Figure 2 - Diagram representing the user flow for adding a Company Description
+*Figure 2 - Diagram representing the user flow for adding a Company Description*
 
 Having developed that workflow and keeping it in mind as the solution to develop for this issue, work was put in to understand the extensive code base already existing so that the changes would fall in line with other inputs.
 
@@ -55,7 +57,7 @@ The following figure allows us to observe the implementation in the experience f
 
 ![Figure 3 - Finalized experience form with company description](https://github.com/user-attachments/assets/f6765bff-4178-4ce8-afe7-b4953bfc9fcc)
 
-Figure 3 - Finalized experience form with company description
+*Figure 3 - Finalized experience form with company description*
 
 ## Changes to the source code
 
@@ -71,13 +73,13 @@ Source code changes in ../sections/*experience.ts:*
 
 ![Figure 4 - experience.ts source code file with the experience schema](https://github.com/user-attachments/assets/78d10aa7-7de1-4149-ba85-e7cfdde7722d)
 
-Figure 4 - experience.ts source code file with the experience schema
+*Figure 4 - experience.ts source code file with the experience schema*
 
 Source code changes in *..dialogs/experience.tsx:*
 
 ![Figure 5 - experience.tsx source code file ](https://github.com/user-attachments/assets/11259a3f-b4ca-415d-a780-f91a1eca8736)
 
-Figure 5 - experience.tsx source code file 
+*Figure 5 - experience.tsx source code file*
 
 As previously mentioned, changes were also made to the templates so that the company description would be rendered before any other experience item, as requested.
 
@@ -85,7 +87,7 @@ Changes in *bronzor.tsx:*
 
 ![Figure 6 - One of the many CV template files and the small change to support the new input](https://github.com/user-attachments/assets/40131059-51a9-442d-b18b-fb7f51fdc2ea)
 
-Figure 6 - One of the many CV template files and the small change to support the new input
+*Figure 6 - One of the many CV template files and the small change to support the new input*
 
 ## Submit the fix
 
