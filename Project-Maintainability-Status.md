@@ -1,7 +1,3 @@
-<h3>Project: <a href="https://github.com/AmruthPillai/Reactive-Resume">Reactive Resume</a></h3>
-<p>Pedro Magalhães - 202108756</p>
-<p>Tomás Romão - 202400393</p>
-<p>Korina Jurić - 202411535</p>
 <h3>Maintainability Assessment</h3>
 <p>After contributing to this project and addressing three issues, we assessed its maintainability across several dimensions using a <strong>Likert scale (1 = poor, 5 = excellent)</strong>:</p>
 
